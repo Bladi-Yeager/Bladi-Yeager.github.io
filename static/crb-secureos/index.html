@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bitácora de CRB SecureOS, una distribución educativa basada en Debian 13.">
+  <meta name="theme-color" content="#101122">
+  <title>Bitácora de CRB SecureOS</title>
+  <link rel="icon" href="assets/escudo.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <a class="salto" href="#contenido">Saltar al contenido</a>
+  <header class="cabecera" id="inicio">
+    <div class="contenedor navegacion">
+      <a class="marca" href="#inicio"><img src="assets/escudo.png" alt="" width="38" height="38">CRB SecureOS</a>
+      <nav aria-label="Navegación principal">
+        <a href="#bitacora">Bitácora</a>
+        <a href="#ediciones">Ediciones</a>
+        <a href="#pruebas">Pruebas</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="portada" aria-labelledby="titulo">
+      <div class="contenedor">
+        <p class="etiqueta">Bitácora de desarrollo</p>
+        <h1 id="titulo">CRB SecureOS</h1>
+        <p class="bajada">Una distribución basada en Debian 13 para aprender Linux, trabajar desde la terminal y probar aplicaciones web en un entorno local.</p>
+        <a class="boton" href="#ediciones">Conoce la entrega 1.3</a>
+      </div>
+    </section>
+
+    <section class="contenedor seccion" id="bitacora" aria-labelledby="titulo-bitacora">
+      <p class="etiqueta">Desarrollo</p>
+      <h2 id="titulo-bitacora">Bitácora del proyecto</h2>
+      <article class="tarjeta destacada" id="avance-i3">
+        <div>
+          <p class="etiqueta"><time datetime="2026-12-03">3 de diciembre de 2026</time> · Edición B</p>
+          <h3>Nuevo menú Inicio para i3</h3>
+          <p>La edición X11 incorpora un menú de búsqueda en la esquina inferior izquierda. Pulsa y suelta <kbd>Super</kbd> o usa <kbd>Super</kbd> + <kbd>D</kbd>. Escribe «ajustes» para localizar la configuración. Usa las flechas para elegir, <kbd>Enter</kbd> para abrir y <kbd>Esc</kbd> para cerrar.</p>
+          <p>Desde Inicio también puedes abrir el Aula CRB y el centro de aplicaciones, o activar el sonido opcional de KeyFox.</p>
+          <details>
+            <summary>ISO actualizada y suma SHA-256</summary>
+            <p><code>CRB-SecureOS-1.3-B-X11-Inicio-amd64.iso</code> · 1,29 GB</p>
+            <code>d333efe28fbde2c8e4a4373ddebd3034dee8532788470f1952e419f66943ffff</code>
+            <p>Consulta las publicaciones del repositorio para ver las descargas disponibles.</p>
+            <a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases">Descargas de la edición X11</a>
+          </details>
+        </div>
+        <figure>
+          <a href="assets/B-menu-inicio.png"><img src="assets/B-menu-inicio.png" alt="Menú Inicio de i3 abierto con el buscador y Ajustes del sistema seleccionados" width="1024" height="768" loading="lazy"></a>
+          <figcaption>Menú Inicio de CRB SecureOS en i3</figcaption>
+        </figure>
+      </article>
+      <div class="entradas">
+        <article class="tarjeta">
+          <p class="etiqueta">Entrega 1.3</p>
+          <h3>El mismo entorno, dos escritorios</h3>
+          <p>La entrega incluye Hyprland sobre Wayland e i3 sobre X11. Puedes repetir los mismos ejercicios y comparar cómo se organizan las ventanas en ambos entornos.</p>
+          <a href="#ediciones">Comparar las ediciones</a>
+        </article>
+        <article class="tarjeta">
+          <p class="etiqueta">Primeros pasos</p>
+          <h3>De KeyFox al Aula CRB</h3>
+          <p>Abre la terminal, consulta la guía incluida y empieza a explorar archivos, permisos y registros con los ejercicios del aula.</p>
+          <a href="#primeros-pasos">Consultar los atajos</a>
+        </article>
+        <article class="tarjeta">
+          <p class="etiqueta">Instalación</p>
+          <h3>Arranque desde disco y persistencia</h3>
+          <p>La entrega reúne capturas de Calamares, del entorno web tras arrancar desde el disco y de la comprobación posterior al reinicio.</p>
+          <a href="#pruebas">Ver las capturas</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="franja">
+      <div class="contenedor seccion" id="ediciones">
+        <p class="etiqueta">Debian 13 · amd64</p>
+        <h2>Ediciones de CRB SecureOS 1.3</h2>
+        <div class="columnas">
+          <article class="tarjeta">
+            <p class="etiqueta">Edición A</p>
+            <h3>Hyprland sobre Wayland</h3>
+            <p>Usa Hyprland para organizar ventanas en mosaico y recorrer espacios de trabajo con el teclado.</p>
+            <p><a href="https://github.com/Bladi-Yeager/crb-secureos-wayland">Repositorio de la edición Wayland</a></p>
+            <details>
+              <summary>Nombre de la ISO y suma SHA-256</summary>
+              <p><code>CRB-SecureOS-1.3-A-Wayland-amd64.iso</code></p>
+              <code>8cf484b6510d3674a4b6b6dea8bcfc0bc81013b436721468a005e039a280a120</code>
+            </details>
+          </article>
+          <article class="tarjeta">
+            <p class="etiqueta">Edición B</p>
+            <h3>i3 sobre X11</h3>
+            <p>Usa i3 para repartir el escritorio entre la terminal, el editor y las ventanas de trabajo.</p>
+            <p><a href="https://github.com/Bladi-Yeager/crb-secureos-x11">Repositorio de la edición X11</a></p>
+            <details>
+              <summary>ISO original de la entrega y suma SHA-256</summary>
+              <p><code>CRB-SecureOS-1.3-B-X11-amd64.iso</code></p>
+              <code>51b2cc281038144d1daae69f069d5d720cf8fd6ae208d0d3a0bd18e0b2882684</code>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contenedor seccion" id="primeros-pasos">
+      <p class="etiqueta">Guía de uso</p>
+      <h2>Primeros pasos en el escritorio</h2>
+      <p class="introduccion">Las dos ediciones comparten estos atajos. Si estás empezando, abre KeyFox y ejecuta <code>less ~/LEEME.txt</code> para consultar la guía incluida.</p>
+      <dl class="atajos">
+        <div><dt>Abrir KeyFox</dt><dd><kbd>Super</kbd> + <kbd>Enter</kbd></dd></div>
+        <div><dt>Abrir el centro de aplicaciones</dt><dd><kbd>Super</kbd> + <kbd>A</kbd></dd></div>
+        <div><dt>Abrir los ajustes</dt><dd><kbd>Super</kbd> + <kbd>I</kbd></dd></div>
+        <div><dt>Leer la guía del Aula CRB</dt><dd><kbd>Super</kbd> + <kbd>F1</kbd></dd></div>
+      </dl>
+      <p class="nota">Super es la tecla que suele llevar el logotipo de Windows.</p>
+    </section>
+
+    <section class="franja">
+      <div class="contenedor seccion" id="pruebas">
+        <p class="etiqueta">Entorno web local</p>
+        <h2>Pruebas de la entrega 1.3</h2>
+        <p class="introduccion">Las capturas de la entrega muestran la página de comprobación local en ambas ediciones. El manual describe cómo la página consulta MariaDB y PostgreSQL desde PHP.</p>
+        <div class="columnas">
+          <figure>
+            <a href="assets/A-disco-web.png"><img src="assets/A-disco-web.png" alt="Captura de la prueba web en la edición Wayland" loading="lazy"></a>
+            <figcaption>Edición A · Hyprland y Wayland</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/B-disco-web.png"><img src="assets/B-disco-web.png" alt="Captura de la prueba web en la edición X11" loading="lazy"></a>
+            <figcaption>Edición B · i3 y X11</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="contenedor pie">
+    <span>Bitácora de CRB SecureOS</span>
+    <a href="#inicio">Volver al inicio</a>
+  </footer>
+</body>
+</html>
