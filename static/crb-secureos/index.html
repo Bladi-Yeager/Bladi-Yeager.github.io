@@ -16,6 +16,7 @@
       <a class="marca" href="#inicio"><img src="assets/escudo.png" alt="" width="38" height="38">CRB SecureOS</a>
       <nav aria-label="Navegación principal">
         <a href="#bitacora">Bitácora</a>
+        <a href="#descarga">Descarga</a>
         <a href="#ediciones">Ediciones</a>
         <a href="#pruebas">Pruebas</a>
       </nav>
@@ -27,7 +28,7 @@
         <p class="etiqueta">Bitácora de desarrollo</p>
         <h1 id="titulo">CRB SecureOS</h1>
         <p class="bajada">Una distribución basada en Debian 13 para aprender Linux, trabajar desde la terminal y probar aplicaciones web en un entorno local.</p>
-        <a class="boton" href="#ediciones">Conoce la entrega 1.3</a>
+        <a class="boton" href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso">Descargar CRB SecureOS 1.3 · i3 · 1,30 GB</a>
       </div>
     </section>
 
@@ -37,21 +38,21 @@
       <article class="tarjeta destacada" id="avance-i3">
         <div>
           <p class="etiqueta"><time datetime="2026-12-03">3 de diciembre de 2026</time> · Edición B</p>
-          <h3>Nuevo menú Inicio para i3</h3>
-          <p>La edición X11 incorpora un menú de búsqueda centrado justo encima de la barra inferior. Pulsa y suelta <kbd>Super</kbd> o usa <kbd>Super</kbd> + <kbd>D</kbd>. Escribe «ajustes» para localizar la configuración. Usa las flechas para elegir, <kbd>Enter</kbd> para abrir y <kbd>Esc</kbd> para cerrar.</p>
-          <p>Desde Inicio también puedes abrir el Aula CRB y el centro de aplicaciones, o activar el sonido opcional de KeyFox.</p>
-          <details>
-            <summary>ISO anterior con menú Inicio y suma SHA-256</summary>
-            <p><code>CRB-SecureOS-1.3-B-X11-Inicio-amd64.iso</code> · 1,29 GB</p>
-            <code>d333efe28fbde2c8e4a4373ddebd3034dee8532788470f1952e419f66943ffff</code>
-            <p>Consulta las publicaciones del repositorio para ver las descargas disponibles.</p>
-            <a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases">Descargas de la edición X11</a>
-          </details>
+          <h3>Instalación desde el escritorio de i3</h3>
+          <p>La sesión live muestra <strong>Instalar CRB SecureOS</strong> en la esquina superior izquierda. Haz clic o pulsa <kbd>Super</kbd> + <kbd>Mayús</kbd> + <kbd>I</kbd> para abrir Calamares.</p>
+          <p>El menú Inicio se abre sobre la barra inferior con <kbd>Super</kbd> o <kbd>Super</kbd> + <kbd>D</kbd>. También se incorporaron el cambio de ventanas con <kbd>Alt</kbd> + <kbd>Tab</kbd>, el saludo de inicio, un panel de recursos, Archivos CRB y un catálogo de 26 aplicaciones con iconos.</p>
+          <a href="#descarga">Ver la descarga y cómo arrancar</a>
         </div>
-        <figure>
-          <a href="assets/B-menu-inicio.png"><img src="assets/B-menu-inicio.png" alt="Menú Inicio con texto ampliado, centrado sobre la barra inferior de i3" width="1920" height="1080" loading="lazy"></a>
-          <figcaption>Menú Inicio de CRB SecureOS en i3</figcaption>
-        </figure>
+        <div class="capturas">
+          <figure>
+            <a href="assets/B-instalar.png"><img src="assets/B-instalar.png" alt="Botón Instalar CRB SecureOS en la esquina superior izquierda del escritorio" width="1920" height="1080" loading="lazy"></a>
+            <figcaption>Acceso a Calamares desde la sesión live</figcaption>
+          </figure>
+          <figure>
+            <a href="assets/B-menu-inicio.png"><img src="assets/B-menu-inicio.png" alt="Buscador del menú Inicio centrado sobre la barra inferior" width="1920" height="1080" loading="lazy"></a>
+            <figcaption>Menú Inicio de i3</figcaption>
+          </figure>
+        </div>
       </article>
       <div class="entradas">
         <article class="tarjeta">
@@ -91,18 +92,16 @@
               <code>8cf484b6510d3674a4b6b6dea8bcfc0bc81013b436721468a005e039a280a120</code>
             </details>
           </article>
-          <article class="tarjeta">
+          <article class="tarjeta" id="descarga">
             <p class="etiqueta">Edición B</p>
             <h3>i3 sobre X11</h3>
-            <p>Usa i3 para repartir el escritorio entre la terminal, el editor y las ventanas de trabajo.</p>
             <p><a class="boton" href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso">Descargar ISO con i3 · 1,30 GB</a></p>
-            <p>Desde el escritorio de la USB o de VirtualBox puedes abrir <strong>Instalar CRB SecureOS</strong> con un clic o con <kbd>Windows</kbd> + <kbd>Mayús</kbd> + <kbd>I</kbd>. Al entrar se oye «Bienvenido, hacker». Con <kbd>Alt</kbd> + <kbd>Tab</kbd> cambias de ventana. La ISO incluye el panel de recursos y el visor de archivos. Se abren con <kbd>Super</kbd> + <kbd>P</kbd> y <kbd>Super</kbd> + <kbd>E</kbd>.</p>
-            <p><a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso.sha256">Comprobar la descarga con SHA-256</a> · <a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-sesion/CRB-SecureOS-1.3-i3-Sesion-amd64.iso">ISO anterior con Inicio centrado</a> · <a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-panel/CRB-SecureOS-1.3-i3-Panel-amd64.iso">Descargar la ISO anterior con panel y archivos</a> · <a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-inicio/CRB-SecureOS-1.3-B-X11-Inicio-amd64.iso">Descargar la ISO anterior con menú Inicio</a></p>
-            <p><a href="https://github.com/Bladi-Yeager/crb-secureos-x11">Repositorio de la edición X11</a></p>
+            <p>En VirtualBox, crea una máquina Debian de 64 bits y monta la ISO como unidad óptica. En un equipo físico, usa una memoria USB de arranque. Selecciona la opción live para probar el escritorio.</p>
+            <p>Si decides instalarlo, revisa el disco de destino en Calamares antes de confirmar. La opción «Borrar disco» elimina los datos del disco seleccionado.</p>
+            <p><a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso.sha256">Descargar el archivo SHA-256</a> · <a href="https://github.com/Bladi-Yeager/crb-secureos-x11/releases/tag/v1.3-i3-instalar">Notas de la versión</a></p>
             <details>
-              <summary>ISO original de la entrega y suma SHA-256</summary>
-              <p><code>CRB-SecureOS-1.3-B-X11-amd64.iso</code></p>
-              <code>51b2cc281038144d1daae69f069d5d720cf8fd6ae208d0d3a0bd18e0b2882684</code>
+              <summary>Ver la suma SHA-256</summary>
+              <p><code>b7765a51357cb58396fa0cfe0f58299f28499725803bb4ec62a86f1e4a59fdcc</code></p>
             </details>
           </article>
         </div>
@@ -119,6 +118,7 @@
         <div><dt>Abrir los ajustes</dt><dd><kbd>Super</kbd> + <kbd>I</kbd></dd></div>
         <div><dt>Leer la guía del Aula CRB</dt><dd><kbd>Super</kbd> + <kbd>F1</kbd></dd></div>
       </dl>
+      <p class="introduccion">En i3, <kbd>Super</kbd> + <kbd>P</kbd> abre el panel de recursos y <kbd>Super</kbd> + <kbd>E</kbd> abre Archivos CRB.</p>
       <p class="nota">Super es la tecla que suele llevar el logotipo de Windows.</p>
     </section>
 

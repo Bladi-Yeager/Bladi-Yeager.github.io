@@ -1,14 +1,16 @@
 +++
-title = 'CRB SecureOS 1.3 y el nuevo menú Inicio de i3'
+title = 'Descarga CRB SecureOS 1.3 con i3 e instalación desde el escritorio'
 date = 2026-12-03T00:00:00-04:00
 draft = false
-description = 'Novedades de CRB SecureOS, nuestra distribución educativa basada en Debian 13.'
+description = 'Descarga la edición i3/X11 basada en Debian 13 y prueba su menú Inicio y el instalador Calamares desde la sesión live.'
 +++
 
 CRB SecureOS es una distribución basada en Debian 13 para aprender a trabajar con Linux y probar aplicaciones web en un entorno local. La entrega 1.3 tiene dos ediciones para equipos de 64 bits. Una usa Hyprland sobre Wayland y la otra usa i3 sobre X11.
 
-La edición de i3 incorpora un menú Inicio con búsqueda de aplicaciones y ajustes. Al pulsar y soltar la tecla Super, el menú se abre centrado sobre la barra inferior. Desde ahí se puede abrir el Aula CRB, buscar aplicaciones o acceder a los ajustes del sistema.
+La ISO de i3 se puede probar desde una memoria USB de arranque o en VirtualBox. En el escritorio live aparece **Instalar CRB SecureOS**. Un clic abre Calamares para elegir el disco de destino y revisar los cambios antes de aplicarlos.
 
-En la [bitácora de CRB SecureOS](/crb-secureos/) están la captura del nuevo menú, las sumas SHA-256 de las ISO, los atajos de teclado y las pruebas de las dos ediciones.
+[Descargar CRB SecureOS 1.3 i3/X11 para 64 bits (ISO, 1,30 GB)](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso) · [Descargar la suma SHA-256](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso.sha256)
 
-[Descargar la ISO con el botón Instalar CRB SecureOS (1,30 GB)](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-instalar/CRB-SecureOS-1.3-i3-Instalar-amd64.iso) · [Descargar la ISO anterior de i3 con Inicio centrado y Alt + Tab (1,30 GB)](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-sesion/CRB-SecureOS-1.3-i3-Sesion-amd64.iso) · [Descargar la ISO anterior de i3 con panel de recursos y visor de archivos (1,29 GB)](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-panel/CRB-SecureOS-1.3-i3-Panel-amd64.iso) · [Descargar la ISO anterior con menú Inicio](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-inicio/CRB-SecureOS-1.3-B-X11-Inicio-amd64.iso)
+Pulsa **Super** para buscar aplicaciones en Inicio y **Alt + Tab** para cambiar de ventana. El panel de recursos se abre con **Super + P** y Archivos CRB con **Super + E**. Las capturas del escritorio y las pruebas de ambas ediciones están en la [bitácora de CRB SecureOS](/crb-secureos/).
+
+[Consultar versiones anteriores de i3/X11](https://github.com/Bladi-Yeager/crb-secureos-x11/releases)
