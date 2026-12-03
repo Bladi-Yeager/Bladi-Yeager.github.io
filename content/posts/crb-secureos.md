@@ -10,3 +10,5 @@ CRB SecureOS es una distribución basada en Debian 13 para aprender a trabajar c
 La edición de i3 incorpora un menú Inicio con búsqueda de aplicaciones y ajustes. Al pulsar y soltar la tecla Super, el menú se abre en la esquina inferior izquierda. Desde ahí se puede abrir el Aula CRB, buscar aplicaciones o acceder a los ajustes del sistema.
 
 En la [bitácora de CRB SecureOS](/crb-secureos/) están la captura del nuevo menú, las sumas SHA-256 de las ISO, los atajos de teclado y las pruebas de las dos ediciones.
+
+[Descargar la ISO de i3 con panel de recursos y visor de archivos (1,29 GB)](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-panel/CRB-SecureOS-1.3-i3-Panel-amd64.iso) · [Descargar la ISO anterior con menú Inicio](https://github.com/Bladi-Yeager/crb-secureos-x11/releases/download/v1.3-i3-inicio/CRB-SecureOS-1.3-B-X11-Inicio-amd64.iso)
